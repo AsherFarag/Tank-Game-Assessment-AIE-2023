@@ -7,7 +7,7 @@
         private RigidBody2D RigidBody2D;
 
         // === Sprite Renderer ===
-        private string SpriteAddress = @"../../Sprites/Bullets/bulletBeigeSilver_outline.png";
+        private string SpriteAddress = @"Sprites/Bullets/bulletBeigeSilver_outline.png";
         private SpriteRenderer Sprite;
 
         private float Damage = 5f;

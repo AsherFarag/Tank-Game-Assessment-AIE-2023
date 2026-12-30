@@ -6,6 +6,7 @@
     <RootNamespace>Tank_Game</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <RollForward>Major</RollForward>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
   </PropertyGroup>
 
@@ -17,6 +18,11 @@
     <Reference Include="MathClasses">
       <HintPath>MathClasses.dll</HintPath>
     </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Sprites\**" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Sounds\**" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

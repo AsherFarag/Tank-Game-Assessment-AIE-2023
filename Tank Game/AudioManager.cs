@@ -6,13 +6,13 @@ namespace Tank_Game
     {
         
         public Sound TankMovementSounds = new Sound();
-        public string TankMovementAddresses = @"../../Sounds/TankMovementSounds/MoveYes.wav";
+        public string TankMovementAddresses = @"Sounds/TankMovementSounds/MoveYes.wav";
 
         public Sound TankFiringSounds = new Sound();
-        public string TankFiringAddresses = @"../../Sounds/TankFiringSounds/ShootYes.wav";
+        public string TankFiringAddresses = @"Sounds/TankFiringSounds/ShootYes.wav";
 
         public Sound TurretRotatingSounds = new Sound();
-        public string TurretRotatingAddresses = @"../../Sounds/TurretRotateSounds/RotateYes.wav";
+        public string TurretRotatingAddresses = @"Sounds/TurretRotateSounds/RotateYes.wav";
 
         public List<Sound> Sounds;
         public List<string> SoundAddressList;

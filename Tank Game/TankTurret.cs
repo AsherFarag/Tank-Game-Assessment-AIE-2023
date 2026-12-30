@@ -11,7 +11,7 @@ namespace Tank_Game
         #region Variables
         public GameObject FirePoint;
         private SpriteRenderer Sprite;
-        private string SpriteAddress = @"../../Sprites/Tank/barrelBlue_outline.png";
+        private string SpriteAddress = @"Sprites/Tank/barrelBlue_outline.png";
 
         public float RotationSpeed = 1; // The Speed the Turret will Rotate at
         #endregion

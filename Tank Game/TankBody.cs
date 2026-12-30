@@ -9,7 +9,7 @@ namespace Tank_Game
         public SpriteRenderer Sprite;
         public PlayerController PlayerController;
 
-        private string SpriteAddress = @"../../Sprites/Tank/tankBlue_outline.png"; // Address for where the Tank Body Sprite is Stored
+        private string SpriteAddress = @"Sprites/Tank/tankBlue_outline.png"; // Address for where the Tank Body Sprite is Stored
 
         public TankTurret Turret;
 

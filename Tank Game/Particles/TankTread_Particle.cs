@@ -6,7 +6,7 @@
         public TankTread_Particle(ref Transform SpawnPoint)
         {
             MaxLifeTime = 10f;
-            Sprite.Load(@"../../Sprites/Tank/tracksLarge.png"); // Loads Sprite for the Tank Body from SpriteAddress
+            Sprite.Load(@"Sprites/Tank/tracksLarge.png"); // Loads Sprite for the Tank Body from SpriteAddress
             ParticleSetTransform(ref SpawnPoint);
         }
 
